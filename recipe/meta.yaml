@@ -3,7 +3,7 @@
 
 package:
   name: r-dataeditr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e9802a42e43f10091e18ec75c044a7ab946e7ca67c92babbe8afa2feaa7a3e3c
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
